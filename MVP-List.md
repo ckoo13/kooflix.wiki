@@ -13,7 +13,7 @@ KooFlix, a Netflix clone, is a video streaming application that allows users to 
 
 ### 4. Browse and Play Videos (8/20/2022, 4 days)
 - Users will be able to see available video titles and browse through titles on the page
-- Users will be able to scroll horizontally through titles and see previews of shows
+- Users will be able to scroll horizontally through titles and see previews of shows which are organized by genre
 - Users will be redirected to the video upon clicking on a certain title
 - Users will be able to watch the video, pause the video, play volume, and see time elapsed of the video
 

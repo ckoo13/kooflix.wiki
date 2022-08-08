@@ -28,6 +28,7 @@
 - index on `user_id`
 - index on `[name, user_id]`, unique constraint
 - `belongs_to :user`
+- `has_many lists`
 
 ## Videos
 | **Column Name** | **Type** | **Details**           |
@@ -44,6 +45,8 @@
 
 - index on `title`
 - `has_many video_genres`
+- `has_many genres through video_genres`
+- `has_many lists`
 
 ## Genre
 | **Column Name** | **Type** | **Details**               |

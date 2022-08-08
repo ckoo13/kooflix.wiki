@@ -12,6 +12,7 @@
 
 - index on `email`, unique constraint
 - index on `session_token`, unique constraint
+- `has_many :profiles`
 
 ## Profiles
 | **Column Name** | **Type**  | **Details**                    |
@@ -26,6 +27,7 @@
 - index on `name`
 - index on `user_id`
 - index on `[name, user_id]`, unique constraint
+- `belongs_to :user`
 
 ## Videos
 | **Column Name** | **Type** | **Details**           |
@@ -41,6 +43,7 @@
 | updated_at      | datetime | not null              |
 
 - index on `title`
+- `has_many video_genres`
 
 ## Genre
 | **Column Name** | **Type** | **Details**               |
@@ -51,6 +54,8 @@
 | updated_at      | datetime | not null                  |
 
 - index on `name`, unique constraint
+- `has_many video_genres`
+- `has_many videos through video_genres`
 
 ## Video Genres
 | **Column Name** | **Type** | **Details**                    |
@@ -63,15 +68,19 @@
 
 - index on `video_id`
 - index on `genre_id`
+- `belongs_to video`
+- `belongs_to genre`
 
 ## Lists
 | **Column Name** | **Type** | **Details**                    |
 |-----------------|----------|--------------------------------|
 | id              | integer  | not null, primary_key          |
 | video_id        | integer  | not null, indexed, foreign_key |
-| user_id         | integer  | not null, indexed, foreign_key |
+| profile_id         | integer  | not null, indexed, foreign_key |
 | created_at      | datetime | not null                       |
 | updated_at      | datetime | not null                       |
 
 - index on `video_id`
-- index on `user_id`
+- index on `profile_id`
+- `belongs_to profile`
+- `belongs_to video`

@@ -1,0 +1,31 @@
+- `/`
+    - `root`
+- `login`
+    - `Session Form`
+- `signup`
+    - `Session Form`
+- `/user/:userid`
+    - `ProfileIndex`
+        - `ProfileIndexItem`
+        - `ProfileForm`
+- `/browse`
+    - `FeaturedMovieComponent`
+    - `GenresIndexComponent`
+        - `GenreItem`
+            - `VideoComponent`
+            - `DescriptionComponent`
+- `/genres/:genreid`
+    - `GenreItem`
+- `/movies`
+    - `VideoComponent`
+    - `DescriptionComponent`
+- `/series`
+    - `VideoComponent`
+    - `DescriptionComponent`
+- `/search`
+    - `VideoComponent`
+    - `DescriptionComponent`
+- `/list`
+    - `VideoComponent`
+    - `DescriptionComponent`
+     

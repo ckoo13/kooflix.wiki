@@ -12,20 +12,28 @@
     - `FeaturedMovieComponent`
     - `GenresIndexComponent`
         - `GenreItem`
-            - `VideoComponent`
-            - `DescriptionComponent`
+            - `VideoIndexComponent`
+                - `VideoComponent`
+                - `DescriptionComponent`
 - `/genres/:genreid`
     - `GenreItem`
+        - `VideoIndexComponent`
+            - `VideoComponent`
+            - `DescriptionComponent`
 - `/movies`
-    - `VideoComponent`
-    - `DescriptionComponent`
+    - `VideoIndexComponent`
+        - `VideoComponent`
+        - `DescriptionComponent`
 - `/series`
-    - `VideoComponent`
-    - `DescriptionComponent`
+    - `VideoIndexComponent`
+        - `VideoComponent`
+        - `DescriptionComponent
 - `/search`
-    - `VideoComponent`
-    - `DescriptionComponent`
+    - `VideoIndexComponent`
+        - `VideoComponent`
+        - `DescriptionComponent`
 - `/list`
-    - `VideoComponent`
-    - `DescriptionComponent`
+    - `VideoIndexComponent`
+        - `VideoComponent`
+        - `DescriptionComponent`
      

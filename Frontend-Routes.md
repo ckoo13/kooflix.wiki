@@ -27,7 +27,7 @@
 - `/series`
     - `VideoIndexComponent`
         - `VideoComponent`
-        - `DescriptionComponent
+        - `DescriptionComponent`
 - `/search`
     - `VideoIndexComponent`
         - `VideoComponent`

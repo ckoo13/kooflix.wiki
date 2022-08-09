@@ -6,6 +6,6 @@ Welcome to the KooFlix wiki!
 
 - [MVP List](https://github.com/ckoo13/kooflix/wiki/MVP-List)
 - [Database Schema](https://github.com/ckoo13/kooflix/wiki/Database-Schema)
-- [Sample State]()
+- [Sample State](https://github.com/ckoo13/kooflix/wiki/Sample-State)
 - [Frontend Routes and Components]()
 - [Backend Routes]()

@@ -38,7 +38,7 @@
 | description     | text     | not null              |
 | rating          | string   | not null              |
 | year            | integer  | not null              |
-| runtime         | integer  | not null              |
+| runtime         | string  | not null              |
 | video_type      | string   | not null              |
 | created_at      | datetime | not null              |
 | updated_at      | datetime | not null              |

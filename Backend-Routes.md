@@ -28,5 +28,5 @@
 - `GET /api/videos` - returns all videos (homepage)
 - `GET /api/videos/:videoId` = video description page
 
-## `Genres
-- `GET /api/genres/:genreid - returns all videos for the specific genre
+## `Genres`
+- `GET /api/genres/:genreid` - returns all videos for the specific genre

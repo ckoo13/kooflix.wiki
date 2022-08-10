@@ -5,7 +5,6 @@
 ## API Endpoints
 ### `Users`
 - `POST /api/user` - sign up
-- `PATCH /api/user` - edit user email, password
 
 ## `Session`
 - `POST /api/session` - login

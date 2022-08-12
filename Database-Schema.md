@@ -14,15 +14,15 @@
 - index on `session_token`, unique constraint
 - `has_many :profiles`
 
-## Profiles
+## `profiles`
 | **Column Name** | **Type**  | **Details**                    |
 |-----------------|-----------|--------------------------------|
-| id              | integer   | not null, primary_key          |
-| name            | string    | not null, indexed              |
-| user_id         | integer   | not null, indexed, foreign key |
-| avatar          | text      | not null                       |
-| created_at      | datettime | not null                       |
-| updated_at      | datetime  | not null                       |
+| `id`              | integer   | not null, primary_key          |
+| `name`            | string    | not null, indexed              |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `avatar`          | text      | not null                       |
+| `created_at`      | datettime | not null                       |
+| `updated_at`      | datetime  | not null                       |
 
 - index on `name`
 - index on `user_id`
@@ -30,58 +30,58 @@
 - `belongs_to :user`
 - `has_many lists`
 
-## Videos
+## `videos`
 | **Column Name** | **Type** | **Details**           |
 |-----------------|----------|-----------------------|
-| id              | integer  | not null, primary_key |
-| title           | string   | not null, indexed     |
-| description     | text     | not null              |
-| rating          | string   | not null              |
-| year            | integer  | not null              |
-| runtime         | string  | not null              |
-| video_type      | string   | not null              |
-| created_at      | datetime | not null              |
-| updated_at      | datetime | not null              |
+| `id`              | integer  | not null, primary_key |
+| `title`           | string   | not null, indexed     |
+| `description`     | text     | not null              |
+| `rating`          | string   | not null              |
+| `year`            | integer  | not null              |
+| `runtime`         | string  | not null              |
+| `video_type`      | string   | not null              |
+| `created_at`      | datetime | not null              |
+| `updated_at`      | datetime | not null              |
 
 - index on `title`
 - `has_many video_genres`
 - `has_many genres through video_genres`
 - `has_many lists`
 
-## Genre
+## `genre`
 | **Column Name** | **Type** | **Details**               |
 |-----------------|----------|---------------------------|
-| id              | integer  | not null, primary_key     |
-| name            | string   | not null, indexed, unique |
-| created_at      | datetime | not null                  |
-| updated_at      | datetime | not null                  |
+| `id`              | integer  | not null, primary_key     |
+| `name`            | string   | not null, indexed, unique |
+| `created_at`      | datetime | not null                  |
+| `updated_at`      | datetime | not null                  |
 
 - index on `name`, unique constraint
 - `has_many video_genres`
 - `has_many videos through video_genres`
 
-## Video Genres
+## `video_genres`
 | **Column Name** | **Type** | **Details**                    |
 |-----------------|----------|--------------------------------|
-| id              | integer  | not null, primary_key          |
-| video_id        | integer  | not null, indexed, foreign_key |
-| genre_id        | integer  | not null, indexed, foreign_key |
-| created_at      | datetime | not null                       |
-| updated_at      | datetime | not null                       |
+| `id`              | integer  | not null, primary_key          |
+| `video_id`        | integer  | not null, indexed, foreign_key |
+| `genre_id`        | integer  | not null, indexed, foreign_key |
+| `created_at`      | datetime | not null                       |
+| `updated_at`      | datetime | not null                       |
 
 - index on `video_id`
 - index on `genre_id`
 - `belongs_to video`
 - `belongs_to genre`
 
-## Lists
+## `lists`
 | **Column Name** | **Type** | **Details**                    |
 |-----------------|----------|--------------------------------|
-| id              | integer  | not null, primary_key          |
-| video_id        | integer  | not null, indexed, foreign_key |
-| profile_id         | integer  | not null, indexed, foreign_key |
-| created_at      | datetime | not null                       |
-| updated_at      | datetime | not null                       |
+| `id`             | integer  | not null, primary_key          |
+| `video_id`        | integer  | not null, indexed, foreign_key |
+| `profile_id`         | integer  | not null, indexed, foreign_key |
+| `created_at`      | datetime | not null                       |
+| `updated_at`      | datetime | not null                       |
 
 - index on `video_id`
 - index on `profile_id`

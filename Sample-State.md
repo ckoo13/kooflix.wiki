@@ -13,13 +13,13 @@
             1: {
                 id: 1,
                 name: "Calvin",
-                user_id: 1,
+                userId: 1,
                 avatar: "assets/images/avatars/profilepic1"
             },
             2: {
                 id: 2,
                 name: "Cailyn",
-                user_id: 1,
+                userId: 1,
                 avatar: "assets/images/avatars/profilepic2"
             }
         },
@@ -31,7 +31,7 @@
                 rating: "TV-MA",
                 year: 2020,
                 runtime: "16 episodes",
-                video_type: "TV"
+                videoType: "TV"
             },
             2: {
                 id: 2,
@@ -40,7 +40,7 @@
                 rating: "PG-13",
                 year: 2008,
                 runtime: "2h 32min",
-                video_type: "movie"
+                videoType: "movie"
             }
         },
         genres: {
@@ -56,25 +56,25 @@
         lists: {
             1: {
                 id: 1,
-                video_id: 1,
-                profile_id: 1
+                videoId: 1,
+                profileId: 1
             },
             2: {
                 id: 2,
-                video_id: 2,
-                profile_id: 1
+                videoId: 2,
+                profileId: 1
             }
         },
-        video_genres: {
+        videoGenres: {
             1: {
                 id: 1,
-                video_id: 1,
-                genre_id: 2
+                videoId: 1,
+                genreId: 2
             },
             2: {
                 id: 2,
-                video_id: 2,
-                genre_id: 1
+                videoId: 2,
+                genreId: 1
             }
         }
     },

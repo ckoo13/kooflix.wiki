@@ -1,10 +1,10 @@
 - `/`
     - `root`
-- `login`
+- `/login`
     - `Session Form`
-- `signup`
+- `/signup`
     - `Session Form`
-- `/user/:userid`
+- `/profiles`
     - `ProfileIndex`
         - `ProfileIndexItem`
         - `ProfileForm`

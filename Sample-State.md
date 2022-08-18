@@ -82,7 +82,8 @@
         loading: true/false
     },
     session: {
-        currentUser: 1
+        currentUser: 1,
+        currentProfile: 1
     },
     errors: {
         login: ["Incorrect email/password combination"]
